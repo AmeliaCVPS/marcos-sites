@@ -378,7 +378,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="projetos" id="trabalhos">
   <div class="wrap">
     <span class="eyebrow">Exemplos</span>
-    <p class="nota-demo" style="margin:6px 0 0;font-size:.92rem;color:var(--mut2);max-width:60ch">Sites de demonstração que criei para mostrar como fica cada tipo de negócio. O seu sai com a sua cara, seus preços e seu WhatsApp.</p>
+    <p class="nota-demo" style="margin:6px 0 0;font-size:.92rem;color:var(--mut2);max-width:60ch">Site de demonstração que criei para mostrar como funciona na prática. O seu sai com a sua cara, seus preços e seu WhatsApp.</p>
     <div class="pasta" id="pasta"><div class="pasta__fixa"><div class="pasta__abas" role="tablist" aria-label="Exemplos"></div><div class="pasta__folhas">
 
     <article class="proj">
@@ -396,35 +396,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
     </article>
 
-    <article class="proj">
-      <div class="palco sobe" style="--luz:#ffeeb8">
-        <div class="ip" data-site="https://studiomartins.vercel.app" data-dominio="studiomartins.vercel.app" data-notif="Quero agendar uma aula experimental 🙂" data-tx="50%" data-ty="64%" style="--sb:#f6f4f0;--sc:#000" aria-label="Site do Studio Martins aberto no celular"></div>
-        <div class="aviso a1"><i style="background:#7a5cf0">↗</i><span><b>Aula experimental</b><small>pedido pelo site</small></span></div>
-        <div class="aviso a2"><i style="background:var(--zap)">✓</i><span><b>Mensagem pronta</b><small>"Quero agendar uma aula"</small></span></div>
-      </div>
-      <div class="sobe">
-        <span class="num">02 · Pilates</span>
-        <h3>Studio Martins</h3>
-        <p>Modalidades, professores e planos explicados em uma página, com animações leves que funcionam bem no celular.</p>
-        <div class="ganho"><span>Aula experimental</span><span>Planos e horários</span></div>
-        <a class="btn btn-escuro" href="https://studiomartins.vercel.app" target="_blank" rel="noopener">Ver site ao vivo ↗</a>
-      </div>
-    </article>
 
-    <article class="proj">
-      <div class="palco sobe" style="--luz:#dff3e6">
-        <div class="ip" data-site="https://amordepata.vercel.app" data-dominio="amordepata.vercel.app" data-notif="Banho e tosa para o Thor, amanhã às 9h" data-tx="32%" data-ty="58%" style="--sb:#fff;--sc:#000" aria-label="Site do pet shop Amor de Pata aberto no celular"></div>
-        <div class="aviso a1"><i style="background:#f08a24">🐾</i><span><b>Banho e tosa</b><small>agendado para amanhã</small></span></div>
-        <div class="aviso a2"><i style="background:var(--zap)">✓</i><span><b>Cliente novo</b><small>veio do Google</small></span></div>
-      </div>
-      <div class="sobe">
-        <span class="num">03 · Pet shop</span>
-        <h3>Amor de Pata</h3>
-        <p>Serviços, pacotes de banho e tosa e o caminho até a loja. Quem acha o pet shop no Google já consegue marcar sem ligar.</p>
-        <div class="ganho"><span>Pacotes</span><span>Como chegar</span><span>WhatsApp</span></div>
-        <a class="btn btn-escuro" href="https://amordepata.vercel.app" target="_blank" rel="noopener">Ver site ao vivo ↗</a>
-      </div>
-    </article>
     </div><div class="pasta__dica">Role para folhear ↓</div></div></div>
   </div>
 </section>
@@ -725,8 +697,6 @@ function criarCarousel(host,items,o={}){
 }
 criarCarousel(document.getElementById('carrossel'),[
   {title:'Barbearia Navalha',description:'Preços, horário ao vivo e agendamento pelo WhatsApp.',image:'img/navalha-1280.webp',href:'barbearia-navalha/',icon:'✂',alt:'Site da barbearia Navalha'},
-  {title:'Studio Martins · Pilates',description:'Modalidades, planos e aula experimental em uma página.',image:'img/studio-martins-1280.webp',href:'https://studiomartins.vercel.app',icon:'◐',alt:'Site do Studio Martins'},
-  {title:'Amor de Pata · Pet shop',description:'Banho e tosa, pacotes e como chegar.',image:'img/amor-de-pata-1280.webp',href:'https://amordepata.vercel.app',icon:'🐾',alt:'Site do pet shop Amor de Pata'},
   {title:'Lila no Limite · Jogo 3D',description:'Corrida no navegador com pistas reais. 960 jogadores em 30 dias.',image:'img/lila-1280.webp',href:'https://lila-no-limite-interlagos.vercel.app',icon:'🏁',alt:'Jogo Lila no Limite'}
 ],{baseWidth:620,aspectRatio:1.6,effect:'tilt',arrows:true,autoplay:true,autoplayDelay:3500,pauseOnHover:true,loop:true});
 if(window.gsap&&window.ScrollTrigger){AC('.galeria .eyebrow',{distance:20,blur:6});AC('#carrossel',{distance:80,scale:.94,tilt:14,duration:1.1,threshold:.15})}
