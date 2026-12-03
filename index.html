@@ -318,7 +318,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <header class="topo">
   <div class="wrap">
     <a class="logo" href="#"><i>M</i>Marcos</a>
-    <nav class="pilula"><a href="#para-quem">Para quem é</a><a href="#trabalhos">Trabalhos</a><a href="#como">Como funciona</a><a href="#videos">Vídeos e jogo</a></nav>
+    <nav class="pilula"><a href="#para-quem">Para quem é</a><a href="#trabalhos">Exemplos</a><a href="#como">Como funciona</a><a href="#videos">Vídeos e jogo</a></nav>
     <a class="btn btn-ama" href="https://wa.me/5511913723047?text=Oi%20Marcos!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis." target="_blank" rel="noopener">Prévia grátis</a>
   </div>
 </header>
@@ -329,7 +329,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <p>Feito para <span class="troca" id="troca">barbearias</span><br>Cardápio, agenda, preços e um botão de WhatsApp com a mensagem pronta. Você vê uma prévia grátis antes de decidir.</p>
     <div class="cta">
       <a class="btn btn-zap" href="https://wa.me/5511913723047?text=Oi%20Marcos!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis%20do%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Pedir prévia no WhatsApp</a>
-      <a class="btn btn-g" href="#trabalhos">Ver trabalhos</a>
+      <a class="btn btn-g" href="#trabalhos">Ver exemplos</a>
     </div>
     <div class="rotulo">Prévia em até 24 h · Sem mensalidade obrigatória · Você só paga se gostar</div>
     <div class="nums">
@@ -377,8 +377,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="projetos" id="trabalhos">
   <div class="wrap">
-    <span class="eyebrow">Trabalhos</span>
-    <div class="pasta" id="pasta"><div class="pasta__fixa"><div class="pasta__abas" role="tablist" aria-label="Trabalhos"></div><div class="pasta__folhas">
+    <span class="eyebrow">Exemplos</span>
+    <p class="nota-demo" style="margin:6px 0 0;font-size:.92rem;color:var(--mut2);max-width:60ch">Sites de demonstração que criei para mostrar como fica cada tipo de negócio. O seu sai com a sua cara, seus preços e seu WhatsApp.</p>
+    <div class="pasta" id="pasta"><div class="pasta__fixa"><div class="pasta__abas" role="tablist" aria-label="Exemplos"></div><div class="pasta__folhas">
 
     <article class="proj">
       <div class="palco sobe" style="--luz:#e6dcff">
@@ -430,7 +431,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="galeria">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--ama)">Mais trabalhos</span>
+    <span class="eyebrow" style="color:var(--ama)">Mais exemplos</span>
     <h2>Arraste para ver <em>de perto</em></h2>
     <div id="carrossel"></div>
   </div>
@@ -664,11 +665,11 @@ function criarCarousel(host,items,o={}){
   const band=(v,max)=>v<0?-.3*(1-Math.exp(v/.55)):v>max?max+.3*(1-Math.exp((max-v)/.55)):v;
   const seta=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
   const root=document.createElement('div');root.className='carousel-container';root.tabIndex=0;
-  root.setAttribute('role','region');root.setAttribute('aria-roledescription','carousel');root.setAttribute('aria-label','Mais trabalhos');
+  root.setAttribute('role','region');root.setAttribute('aria-roledescription','carousel');root.setAttribute('aria-label','Mais exemplos');
   root.style.setProperty('--max',baseWidth+'px');root.style.setProperty('--carousel-radius',radius+'px');
   root.innerHTML=`<div class="carousel-stage"><div class="carousel-viewport"></div>
     <div class="carousel-controls">${arrows?`<button type="button" class="carousel-arrow" data-dir="-1" aria-label="Anterior">${seta('M15 18l-6-6 6-6')}</button>`:''}
-    <div class="carousel-dots">${items.map((_,i)=>`<button type="button" class="carousel-dot" data-i="${i}" aria-label="Ir para o trabalho ${i+1}"><span class="carousel-dot-mark"></span></button>`).join('')}</div>
+    <div class="carousel-dots">${items.map((_,i)=>`<button type="button" class="carousel-dot" data-i="${i}" aria-label="Ir para o exemplo ${i+1}"><span class="carousel-dot-mark"></span></button>`).join('')}</div>
     ${arrows?`<button type="button" class="carousel-arrow" data-dir="1" aria-label="Próximo">${seta('M9 18l6-6-6-6')}</button>`:''}</div>
     <span class="carousel-frame-rim"></span></div>`;
   host.append(root);
